@@ -18,4 +18,5 @@ https://docs.microsoft.com/en-us/azure/iot-hub/iot-hub-device-sdk-c-iothubclient
  
  
 SignalR:  
-https://docs.microsoft.com/en-us/aspnet/signalr/overview/getting-started/tutorial-gettingstarted-with-signalr  https://docs.microsoft.com/en-us/aspnet/signalr/overview/guide-to-the-api/hubs-api-guidenet-client#clientsetup 
+https://docs.microsoft.com/en-us/aspnet/signalr/overview/getting-started/tutorial-gettingstarted-with-signalr 
+https://docs.microsoft.com/de-de/aspnet/signalr/overview/guide-to-the-api/hubs-api-guide-net-client
